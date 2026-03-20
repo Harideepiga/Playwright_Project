@@ -1,0 +1,33 @@
+{
+  "app": {
+    "url": "https://selenium-prd.firebaseapp.com/"
+  },
+  "students": [
+    {
+      "name": "John Doe",
+      "fatherName": "Robert Doe",
+      "postalAddress": "123 Main St",
+      "personalAddress": "456 Elm St",
+      "sex": "Male",
+      "city": "New York",
+      "course": "Math",
+      "district": "Manhattan",
+      "state": "NY",
+      "pinCode": "10001",
+      "email": "john.doe@example.com"
+    },
+    {
+      "name": "Jane Smith",
+      "fatherName": "Michael Smith",
+      "postalAddress": "789 Oak St",
+      "personalAddress": "101 Pine St",
+      "sex": "Female",
+      "city": "Los Angeles",
+      "course": "Science",
+      "district": "LA District",
+      "state": "CA",
+      "pinCode": "90001",
+      "email": "jane.smith@example.com"
+    }
+  ]
+}
